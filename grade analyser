@@ -1,0 +1,12 @@
+#to display grade
+grade=int(input("enter your grade:"))
+if grade>=85:
+    print("Grade:outstanding")
+elif grade>=75:
+    print("Grade:good")
+elif grade>=65:
+    print("Grade:can do better") 
+elif grade>=55:
+    print("Grade:pass")
+elif grade<55: 
+    print("Grade:fail")              
